@@ -114,24 +114,6 @@ git commit --verbose
 
 ```
 
-## Commit size
-
-Big changes are hard to understand and review by other developers.
-Therefore, you should make multiple small commits instead of one big commit.
-These commits should also follow the Single Responsibility Principle (SRP)
-to further improve the understandability of changes.
-
-Best practices in code reviews regarding the size of code changes [1]:
-
-- "Keep code changes small."
-- "Keep one Pull Request per concern."
-
-Reference:
-
-[1] Dong, L., Zhang, H., Yang, L., Weng, Z., Yang, X., Zhou, X., & Pan, Z. (2021).
-Survey on Pains and Best Practices of Code Review.
-2021 28th Asia-Pacific Software Engineering Conference (APSEC), 482–491. [https://doi.org/10.1109/APSEC53868.2021.00055](https://doi.org/10.1109/APSEC53868.2021.00055)
-
 ## Commit messages
 
 Good commit messages helps other developers to understand the changes in your codebase.
@@ -179,6 +161,24 @@ and gives the commit message more contextual information (why the change).
 Example: `Add validation to email input field (closes issue #42)`
 
 Good blog article with further information: [https://cbea.ms/git-commit/](https://cbea.ms/git-commit/).
+
+## Commit size
+
+Big changes are hard to understand and review by other developers.
+Therefore, you should make multiple small commits instead of one big commit.
+These commits should also follow the Single Responsibility Principle (SRP)
+to further improve the understandability of changes.
+
+Best practices in code reviews regarding the size of code changes [1]:
+
+- "Keep code changes small."
+- "Keep one Pull Request per concern."
+
+Reference:
+
+[1] Dong, L., Zhang, H., Yang, L., Weng, Z., Yang, X., Zhou, X., & Pan, Z. (2021).
+Survey on Pains and Best Practices of Code Review.
+2021 28th Asia-Pacific Software Engineering Conference (APSEC), 482–491. [https://doi.org/10.1109/APSEC53868.2021.00055](https://doi.org/10.1109/APSEC53868.2021.00055)
 
 ## Undo changes
 
@@ -497,6 +497,6 @@ See the [GitHub Docs](https://docs.github.com/en/pull-requests/committing-change
 
 ## License
 
-Copyright © 2022-2025 Andreas Bauer
+Copyright © 2022-2026 Andreas Bauer
 
 This work is licensed under [CC BY-SA 4.0](./LICENSE).
